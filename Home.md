@@ -12,7 +12,7 @@ This will create a repository on your own account that you have full control ove
 
 Clone the AgreementMaker forked repository on your local computer using your favorite Git client.  For the CLI client, you can do:
 
-    git clone git@github.com:yourname/agreementmaker.git
+    git clone https://github.com/yourname/agreementmaker.git
 
 where `yourname` refers to your GitHub account name.  The clone URL is also available from the repository page on GitHub.
 
