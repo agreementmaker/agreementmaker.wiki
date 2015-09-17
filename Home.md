@@ -14,6 +14,10 @@ Clone the AgreementMaker forked repository on your local computer using your fav
 
     git clone https://github.com/yourname/agreementmaker.git
 
+or
+
+    git clone git@github.com:cstroe/agreementmaker.git
+
 where `yourname` refers to your GitHub account name.  The clone URL is also available from the repository page on GitHub.
 
 After this, you should do an initial build:
