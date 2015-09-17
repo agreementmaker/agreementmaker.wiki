@@ -16,7 +16,7 @@ Clone the AgreementMaker forked repository on your local computer using your fav
 
 or
 
-    git clone git@github.com:cstroe/agreementmaker.git
+    git clone git@github.com:yourname/agreementmaker.git
 
 where `yourname` refers to your GitHub account name.  The clone URL is also available from the repository page on GitHub.
 
