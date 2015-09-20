@@ -8,4 +8,4 @@ The matching algorithm creates the similarity matrix. The selection algorithm th
 * On the `Selection Algorithm` page, you want to use the `Maximum Weighted Bi-partite Matching Selection` selection algorithm.  This algorithm currently computes a 1-1 alignment.
 * Click `Run Matching Task`.
 
-A progress window will pop up.  When the algorithm is done, the `Ok` button will become active, so that you can dismiss the progress window.
+A progress window will pop up.  When the algorithm is done, the `Ok` button will become active, so that you can dismiss the progress window.  A new row for the matcher will be added to the matchers table in the `Matching Tasks Control Panel`.
