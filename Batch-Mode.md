@@ -1,6 +1,6 @@
 # Batch Mode
 
-Running multiple matching tasks at once can be automated by creating a JSON file that describes the tasks, and then running them in AgreementMaker.
+Running multiple matching tasks can be automated by creating a JSON file that describes the tasks, and then running them in AgreementMaker.
 
 There are samples of the JSON files [here](https://github.com/agreementmaker/agreementmaker/blob/master/AgreementMaker-OSGi/AgreementMaker-BatchMode/src/test/resources/json/sample.json) and [here](https://github.com/agreementmaker/agreementmaker/blob/master/AgreementMaker-OSGi/AgreementMaker-BatchMode/src/test/resources/json/twotask.json).
 
