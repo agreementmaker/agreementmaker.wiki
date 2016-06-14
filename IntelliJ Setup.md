@@ -55,7 +55,6 @@ $HOME/am/idea*/bin/idea.sh &
 Some deviation from the defaults can be made:
 
 Check "Import Maven projects automatically."
-Phase to be used for folders update: generate-resources.
 
 * Next, the project the AgreementMaker OSGi project should be selected.  Click Next.
 * Select your project JDK.  Make sure you have the latest JDK installed and select it.
