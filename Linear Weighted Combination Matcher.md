@@ -1,6 +1,4 @@
-# Linear Weighted Combination (LWC) Matcher
-
-[This matcher](https://github.com/agreementmaker/agreementmaker/blob/master/AgreementMaker-OSGi/AgreementMaker-Matchers/src/main/java/am/matcher/Combination/CombinationMatcher.java) merges the results of multiple matching algorithms into one unified result.  It allows AgreementMaker to take advantage of multiple matching algorithms, each having their own strengths, and obtain an overall better matching result.
+The [Linear Weighted Combination Matcher](https://github.com/agreementmaker/agreementmaker/blob/master/AgreementMaker-OSGi/AgreementMaker-Matchers/src/main/java/am/matcher/Combination/CombinationMatcher.java#L17) (LWC) merges the results of multiple matching algorithms into one unified result.  It allows AgreementMaker to take advantage of multiple matching algorithms, each having their own strengths, and obtain an overall better matching result.
 
 The LWC implements a linear combination with computed weights:
 
@@ -10,7 +8,7 @@ The weights are computed by various quality metrics.
 
 ## Quality Metrics
 
-Quality metrics can be categorized by their granularity:
+[Quality metrics](https://github.com/agreementmaker/agreementmaker/blob/master/AgreementMaker-OSGi/AgreementMaker-Core/src/am/app/mappingEngine/qualityEvaluation/QualityMetricRegistry.java#L37) can be categorized by their granularity:
 * global metrics - compute one quality value for all the results of a matcher
 * local metrics - compute one quality value for each concept pair (s, t) result of a matcher
 
@@ -53,4 +51,4 @@ Finally, the confidence:
 
     Confidence(s2, t2) = 0.5 - 0.366... = 0.133...
 
-
+More examples are shown in the [LocalConfidenceQualityTest](https://github.com/agreementmaker/agreementmaker/blob/master/AgreementMaker-OSGi/AgreementMaker-Core/test/am/app/mappingEngine/qualityEvaluation/metrics/LocalConfidenceQualityTest.java#L19).
