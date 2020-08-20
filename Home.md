@@ -23,7 +23,7 @@ where `yourname` refers to your GitHub account name.  The clone URL is also avai
 After this, you should do an initial build:
 
     cd agreementmaker/AgreementMaker-OSGi
-    mvn install
+    ./gradlew build
 
 It should be successful.
 
